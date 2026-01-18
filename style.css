@@ -1,0 +1,168 @@
+/* ================== BASE ================== */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #0b1d2a;
+  color: white;
+}
+
+.app {
+  max-width: 900px;
+  margin: auto;
+  padding: 0.6rem;
+}
+
+/* ================== INPUT + BUTTON ================== */
+input,
+button {
+  box-sizing: border-box;
+  font-size: 0.7rem;
+  line-height: 1.05;
+  padding: 0.22rem 0.4rem;
+  border-radius: 5px;
+}
+
+button {
+  background: #1e90ff;
+  border: none;
+  color: white;
+  padding: 0.22rem 0.55rem;
+  cursor: pointer;
+}
+
+/* ================== HEADER ================== */
+.app-header {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 4px;
+}
+
+.app-icon {
+  font-size: 0.95rem;
+}
+
+.app-title {
+  font-size: 0.85rem;
+}
+
+/* ================== SEARCH ================== */
+.search-row {
+  display: flex;
+  gap: 5px;
+  margin-top: 4px;
+}
+
+.search-row input {
+  flex: 1;
+  height: 24px;
+  min-width: 0;
+}
+
+.search-row button {
+  height: 24px;
+  padding: 0 0.5rem;
+}
+
+/* ================== SAVE BUTTON ================== */
+#saveBtn {
+  margin-top: 4px;
+  font-size: 0.68rem;
+  padding: 0.2rem 0.45rem;
+}
+
+/* ================== STATUS ================== */
+#statusMsg {
+  display: none;
+  padding: 4px 6px;
+  font-size: 0.65rem;
+  background: rgba(255, 200, 100, 0.2);
+  color: #ffd28a;
+}
+
+/* ================== FAVORITES ================== */
+#favorites {
+  margin-top: 4px;
+}
+
+#favCarousel {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 0;
+  overflow-x: auto;
+}
+
+.fav-card {
+  background: #1c2f3f;
+  padding: 2px 6px;
+  height: 20px;
+  border-radius: 999px;
+  font-size: 0.6rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.fav-card-name {
+  max-width: 90px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fav-card.active {
+  background: #1e90ff;
+}
+
+/* ================== TEMPERATURE (INLINE, MICRO) ================== */
+#tempBox {
+  margin: 3px 0 1px 0;
+  text-align: center;
+}
+
+#temp {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  line-height: 1;
+}
+
+/* località */
+#temp > div:first-child {
+  font-size: 0.7rem !important;
+  font-weight: 400 !important;
+  opacity: 0.7 !important;
+  white-space: nowrap;
+}
+
+/* temperatura — OVERRIDE INLINE JS */
+#temp > div:last-child {
+  font-size: 1.5rem !important;   /* QUI AVVIENE LA RIDUZIONE REALE */
+  font-weight: 600 !important;
+  line-height: 1 !important;
+}
+
+/* dettagli */
+#details {
+  margin-top: 0;
+  font-size: 0.5rem;
+  opacity: 0.65;
+}
+
+/* ================== MAP ================== */
+#map {
+  height: 360px;
+  border-radius: 8px;
+  margin-top: 0.6rem;
+}
+
+/* ================== TOUCH ================== */
+button,
+.fav-card {
+  touch-action: manipulation;
+}

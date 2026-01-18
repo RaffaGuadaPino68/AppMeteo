@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meteo Locale</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#1e90ff">
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+</head>
+
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./service-worker.js");
+  }
+</script>
+
+<body>
+
+  <div id="statusMsg"></div>
+
+  <div class="app">
+
+    <header class="app-header">
+      <span class="app-icon">🌡️</span>
+      <span class="app-title">Meteo Locale</span>
+    </header>
+
+    <div class="search-row">
+      <input id="cityInput" placeholder="Es. Rovegno Liguria">
+      <button id="searchBtn" onclick="searchCity()">Cerca</button>
+    </div>
+
+
+    <button id="saveBtn" onclick="saveCurrent()" style="display:none">
+      ⭐ Salva località
+    </button>
+
+    <div id="favorites">
+      <div id="favCarousel"></div>
+    </div>
+
+    <div id="tempBox">
+      <div id="temp"></div>
+      <div id="details"></div>
+    </div>
+
+    <div id="map"></div>
+
+  </div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
